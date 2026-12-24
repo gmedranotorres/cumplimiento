@@ -214,6 +214,51 @@ In the top three fifths, EJ tracts get more inspections per resident, yet a larg
 
 **Exposures.** Inspections per resident rise with the exposures score (air, diesel, cancer risk, traffic, lead), from 0.40 in the lowest fifth to 1.65 in the highest. Still, 298,282 of the 542,773 people in the highest-exposure fifth (55%) live in a tract with no inspection since 2010. The largest groups are in Near North Side, South Lawndale, Garfield Ridge, West Lawn, Irving Park, North Lawndale, Clearing and Austin. The exposures score is built from air quality, diesel, traffic and lead, much of which comes from roads, rail and old housing that these permit programs do not cover.
 
+## 7. Repeat violators and penalties
+
+A site is an ECHO facility, or a water permit with no facility record. Cases are the air, hazardous waste and water cases from sections 2 and 5: 471 since 2010, at 249 sites. Penalties come from each program's formal actions settled since 2010, in dollars of the year they were set. Hazardous waste uses the final penalty, not the proposed one.
+
+**Repeat violation looks the same in both groups.**
+
+| Sites with a violation since 2010 | EJ (117 sites) | Rest of city (132) |
+|---|---|---|
+| 2 or more cases | 39% [31–48%] | 38% [30–46%] |
+| 5 or more cases | 6% [3–12%] | 6% [3–12%] |
+| Share of cases at the top tenth of sites | 33% | 31% |
+
+**Penalties are more common and larger in EJ neighborhoods, except for water.**
+
+| | EJ | Rest of city |
+|---|---|---|
+| Violating sites that paid any penalty since 2010 | 35% [27–44%] (41 of 117) | 20% [14–28%] (27 of 132) |
+| Air violators penalized in air | 27 of 79 | 20 of 85 |
+| Hazardous waste violators penalized in waste | 10 of 37 | 2 of 31 |
+| Water violators penalized in water | 2 of 14 | 4 of 23 |
+| Single-site penalties: count, median | 62, $25,000 | 39, $15,300 |
+| Single-site penalties of $100,000 or more | 16 | 5 |
+| Single-site penalty total | $5.3 million | $2.4 million |
+
+Six more penalized actions ($1.7 million counted once) name other sites too, such as chain-wide orders for grocery stores, one order for two power plants under the same owner, and the sewer overflow settlement shared by the water district and the city. Their amounts may cover all the sites, so they are left out of the medians and totals above.
+
+Counting every penalized action once, U.S. EPA set most of the penalty money in EJ neighborhoods: 41 penalized actions and $5.0 million, against 24 state actions and $0.9 million. Elsewhere the state set more penalties (26 against 16), U.S. EPA the larger amounts.
+
+**Most cases since 2010.**
+
+| Site | Area | EJ | Cases | Air / waste / water | Penalties | Total |
+|---|---|---|---|---|---|---|
+| Atlas Tube | South Deering | yes | 16 | 1 / 0 / 15 | 0 | $0 |
+| W-Z NMA Office Owner VIII | Near North Side | no | 10 | 0 / 0 / 10 | 0 | $0 |
+| South Chicago Property Development | East Side | yes | 9 | 9 / 0 / 0 | 3 | $708,000 |
+| Calumet Energy Power Station | South Deering | yes | 8 | 0 / 0 / 8 | 0 | $0 |
+| 300 North LaSalle | Near North Side | no | 8 | 0 / 0 / 8 | 0 | $0 |
+| Fleischmann's Vinegar | New City | yes | 7 | 7 / 0 / 0 | 3 | $424,364 |
+| MPEA Energy Center | Near South Side | no | 7 | 0 / 0 / 7 | 0 | $0 |
+| Prudential Plaza | Loop | no | 7 | 0 / 0 / 7 | 0 | $0 |
+| Chicago Specialties | Riverdale | yes | 6 | 0 / 0 / 6 | 0 | $0 |
+| River East Plaza | Near North Side | no | 6 | 0 / 0 / 6 | 0 | $0 |
+
+**Reading.** Sites in EJ neighborhoods violate again about as often as sites elsewhere, but when they violate air or hazardous waste rules they are more likely to pay, and pay more, mostly through U.S. EPA. Water is different everywhere: the sites with the most cases are water permits, and none of the top ones paid a water penalty since 2010. Downtown towers ran warm cooling water; Atlas Tube, Calumet Energy and Chicago Specialties are the Southeast Side industrial sites from section 5. The water program's lack of penalties is citywide, but the violations it left unpenalized in EJ neighborhoods were the larger, industrial ones.
+
 ## Definitions
 
 - **Case (air):** one record in the ICIS-Air violation history, a federally reportable or high priority violation. Date: the earliest determination date, or the high priority "day zero".
@@ -226,6 +271,7 @@ In the top three fifths, EJ tracts get more inspections per resident, yet a larg
 
 - The files do not link an action to a specific violation. An action counts if it happened at the same site within a year after the violation, which can overstate follow-through at sites with many violations.
 - Inspections count only facilities active today.
+- Penalties are in nominal dollars. A penalty settled since 2010 may be for violations found before 2010, and a site counts as penalized whichever violation the penalty was for.
 - Water permits are placed at the ECHO facility location. The water program's own coordinates are often wrong (downtown towers placed in the suburbs).
 - The EJ rule uses the score's percentile. The city's alders briefing and press coverage describe it that way. Applying it to the raw score would mark only 8 tracts.
 - "Contiguous" is read as sharing a border, not only a corner.

@@ -20,12 +20,14 @@ Records from 2010 to December 2026. 95% ranges in brackets.
 | Residents in a tract with no inspection since 2010 | 60% | 72% |
 | Air violations with formal action within a year | 60% [51–67%] | 57% [48–65%] |
 | Air violations back in compliance | 90% | 88% |
+| Violating sites with 2 or more cases since 2010 | 39% [31–48%] | 38% [30–46%] |
+| Violating sites that paid a penalty since 2010 | 35% [27–44%] | 20% [14–28%] |
 | Water permits inspected since 2010 | 30% [23–38%] | 28% [22–35%] |
 | Water permits with a violation never acted on within a year | 62% [36–82%] (8 of 13) | 5% [1–22%] (1 of 22) |
 
-Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention: 55% of residents in the highest-exposure fifth live in a tract with no inspection since 2010. Per resident, EJ neighborhoods get four times the inspections, but these cluster in a few industrial tracts, and 60% of EJ residents live in a tract that had none. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look.
+Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Sites violate again about as often in both, but violators in EJ neighborhoods are more likely to pay a penalty (35% against 20%), and pay more, mostly through U.S. EPA. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention: 55% of residents in the highest-exposure fifth live in a tract with no inspection since 2010. Per resident, EJ neighborhoods get four times the inspections, but these cluster in a few industrial tracts, and 60% of EJ residents live in a tract that had none. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look.
 
-**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Illinois EPA does record its water actions in EPA's system, so this is not just missing state records; the responses that came were mostly from U.S. EPA in 2021–2025, more than a year late. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
+**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Illinois EPA does record its water actions in EPA's system, so this is not just missing state records; the responses that came were mostly from U.S. EPA in 2021–2025, more than a year late. None of these sites paid a water penalty since 2010; nor did the downtown towers with the most water violations, so water penalties are rare citywide. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
 
 ## Data
 
@@ -57,6 +59,7 @@ uv run python scripts/06_gap_sites.py
 uv run python scripts/07_water.py
 uv run python scripts/08_effluent.py    # first run reads 16.8 GB, several minutes
 uv run python scripts/09_per_resident.py
+uv run python scripts/10_repeat_penalties.py
 ```
 
 The city's site blocks scripted downloads of the EJ Index workbook. `01_download.py` prints the page to open and where to save the file.
@@ -72,12 +75,12 @@ The city's site blocks scripted downloads of the EJ Index workbook. `01_download
 | `07_water.py` | Adds water permits: inspections, violation episodes and follow-through |
 | `08_effluent.py` | Checks over-limit discharges against EPA's effluent file (keeps only Chicago's rows) |
 | `09_per_resident.py` | Inspections, facilities and violations per resident, with 2020 Census population |
+| `10_repeat_penalties.py` | Repeat violators and penalties from each program's formal actions |
 
 Outputs go to `data/out`.
 
 ## Next
 
-- Repeat violators and penalties
 - A Streamlit app with a map and the comparison
 
 ## License
