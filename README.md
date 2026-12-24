@@ -1,8 +1,8 @@
-# Cumplimiento
+# Vigilancia
 
 **When an environmental violation is found at a Chicago facility, what happens next, and does it depend on the neighborhood?**
 
-Cumplimiento ("compliance" in Spanish) follows U.S. EPA and Illinois EPA enforcement records for Chicago's air, water and hazardous waste facilities. It compares the city's environmental justice (EJ) neighborhoods with the rest of the city on who gets inspected, whether violations lead to formal action and penalties, and which sites keep violating.
+Vigilancia ("oversight" in Spanish) follows U.S. EPA and Illinois EPA enforcement records for Chicago's air, water and hazardous waste facilities. It compares the city's environmental justice (EJ) neighborhoods with the rest of the city on who gets inspected, whether violations lead to formal action and penalties, and which sites keep violating.
 
 The analysis is done, and a map app lets you explore it: see [The app](#the-app).
 

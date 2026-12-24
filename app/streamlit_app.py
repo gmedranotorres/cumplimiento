@@ -1,4 +1,4 @@
-"""Cumplimiento: EPA enforcement at Chicago facilities, EJ neighborhoods against the rest of the city.
+"""Vigilancia: EPA enforcement at Chicago facilities, EJ neighborhoods against the rest of the city.
 
 Run with: uv run streamlit run app/streamlit_app.py
 Reads app/files, written by scripts/11_app_files.py.
@@ -19,7 +19,7 @@ RAMP = ["#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"]  # one-hue sequen
 INK, INK2, GRID = "#191919", "#666666", "#e7e7e7"
 GROUP = alt.Scale(domain=[EJ, REST], range=[BLUE, ORANGE])
 
-st.set_page_config(page_title="Cumplimiento: Chicago enforcement map", layout="wide")
+st.set_page_config(page_title="Vigilancia: Chicago enforcement map", layout="wide")
 
 
 @st.cache_data
@@ -35,7 +35,7 @@ pct = lambda x: f"{x:.0%}"
 yes_no = lambda b: "yes" if b else "no"
 
 # --- Header ---
-st.title("Cumplimiento")
+st.title("Vigilancia")
 st.markdown("**When an environmental violation is found at a Chicago facility, what happens next, "
             "and does it depend on the neighborhood?**")
 st.caption(f"U.S. EPA and Illinois EPA records for air, water and hazardous waste facilities, 2010 to {summ['data_through']}. "

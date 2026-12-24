@@ -39,7 +39,7 @@ ZIPPED = [
 
 
 def fetch(url: str) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": "cumplimiento-data-download"})
+    request = urllib.request.Request(url, headers={"User-Agent": "vigilancia-data-download"})
     with urllib.request.urlopen(request) as response:
         return response.read()
 
@@ -67,7 +67,7 @@ def main() -> None:
             continue
         print(f"downloading {url} (large) ...")
         target.parent.mkdir(parents=True, exist_ok=True)
-        request = urllib.request.Request(url, headers={"User-Agent": "cumplimiento-data-download"})
+        request = urllib.request.Request(url, headers={"User-Agent": "vigilancia-data-download"})
         with urllib.request.urlopen(request) as response, open(target, "wb") as dst:
             shutil.copyfileobj(response, dst, length=1 << 20)
 
@@ -75,7 +75,7 @@ def main() -> None:
         print(f"have {POP_FILE.name}")
     else:
         print(f"downloading {BLOCKS} (300 MB, kept only as a tract table) ...")
-        request = urllib.request.Request(BLOCKS, headers={"User-Agent": "cumplimiento-data-download"})
+        request = urllib.request.Request(BLOCKS, headers={"User-Agent": "vigilancia-data-download"})
         with tempfile.TemporaryFile() as tmp:
             with urllib.request.urlopen(request) as response:
                 shutil.copyfileobj(response, tmp, length=1 << 20)
