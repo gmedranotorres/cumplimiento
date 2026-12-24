@@ -1,0 +1,12 @@
+[project]
+name = "cumplimiento"
+version = "0.1.0"
+description = "EPA enforcement follow-through at Chicago facilities, in environmental justice neighborhoods and the rest of the city"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1",
+    "polars>=1.0",
+    "pyshp>=2.3",
+    "shapely>=2.0",
+]

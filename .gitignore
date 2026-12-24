@@ -1,0 +1,10 @@
+# Data is downloaded by scripts/01_download.py and kept out of git
+data
+data/
+data.nosync/
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
