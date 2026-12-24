@@ -176,7 +176,7 @@ Seven of the eight EJ permits never acted on are industrial sites on the Southea
 | Midwest Marine Terminals | to 2022 | U.S. EPA 2021 | U.S. EPA compliance order, Apr 2023 |
 | Chicago Rail and Port | 2025 | state 2025 | earlier state letters and order (2019–2021) |
 
-**Reading.** The sites were inspected, mostly by Illinois EPA, but responses to discharge violations were rare and late. When responses came, most were from U.S. EPA during its 2021–2025 focus on Southeast Chicago, more than a year after the violations. Atlas Tube and Calumet Energy went over their limits for years with no state action on record. The last open question is what is in Illinois EPA's paper files, which only a records (FOIA) request can answer.
+**Reading.** The sites were inspected, mostly by Illinois EPA, but responses to discharge violations were rare and late. When responses came, most were from U.S. EPA during its 2021–2025 focus on Southeast Chicago, more than a year after the violations. Atlas Tube and Calumet Energy went over their limits for years with no state action on record. "No response" here means none in U.S. EPA or Illinois EPA public data: informal contacts kept only in paper files would not show.
 
 **What was over the limit differs, and that sharpens the lead.**
 
@@ -203,6 +203,7 @@ Downtown towers mostly ran cooling water a little too warm, and most got a respo
 - The EJ rule uses the score's percentile. The city's alders briefing and press coverage describe it that way. Applying it to the raw score would mark only 8 tracts.
 - "Contiguous" is read as sharing a border, not only a corner.
 - The EJ Index data file is marked preliminary by the city.
+- "No recorded action" means none in public U.S. EPA and Illinois EPA data. Informal contacts kept only in Illinois EPA's paper files would not show; Illinois EPA does enter its formal and written water actions in EPA's system.
 - In sections 2 to 4, "inspection" means air or hazardous waste. Section 5 adds water.
 - Some facility locations are mailing addresses, and the active flag lags closures.
 - Tracts are compared by counts and rank correlations, without population: inspections per resident would need Census population counts.

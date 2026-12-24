@@ -74,7 +74,6 @@ Outputs go to `data/out`.
 
 - Inspections per resident, with Census population counts
 - Repeat violators and penalties
-- A records (FOIA) request to Illinois EPA for the Southeast Side water compliance files
 - A Streamlit app with a map and the comparison
 
 ## License
