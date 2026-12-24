@@ -168,9 +168,9 @@ Seven of the eight EJ permits never acted on are industrial sites on the Southea
 | Permit | Violations since 2010 | Inspections | Actions on record |
 |---|---|---|---|
 | Atlas Tube (steel tubes) | 15 episodes, 2010–2021 | state 2011, 2013; U.S. EPA 2022 | U.S. EPA letter, Dec 2022 |
-| Calumet Energy (power plant) | 7 episodes, 2011–2025 | state 2011–2019 (6); U.S. EPA 2022 | none |
+| Calumet Energy (power plant) | 7 episodes, 2011–2025 | state 2010–2019 (6); U.S. EPA 2022 | none |
 | PVS Chemical | 2012–2014 | state 2010–2016; U.S. EPA 2019 | none since the 1998 order |
-| Midwest Generation Fisk (power plant, closed 2012) | 2010–2011 | state 2010–2012 | none |
+| Midwest Generation Fisk (power plant, closed 2012) | 2010–2011 | state 2010–2016; U.S. EPA 2013 | none |
 | Chicago Shredding | 2010 | state 2012, 2017 | state letter 2012, consent order 2014 |
 | Beelman River Terminals | to 2023 | state 2011, 2016; U.S. EPA 2023 | U.S. EPA compliance order, Apr 2025 |
 | Midwest Marine Terminals | to 2022 | U.S. EPA 2021 | U.S. EPA compliance order, Apr 2023 |
