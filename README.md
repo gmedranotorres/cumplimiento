@@ -19,7 +19,7 @@ Records from 2010 to December 2026. 95% ranges in brackets.
 | Air violations with formal action within a year | 60% [51–67%] | 57% [48–65%] |
 | Air violations back in compliance | 90% | 88% |
 
-Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
+Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
 
 ## Data
 
@@ -45,6 +45,7 @@ uv run python scripts/02_profile_chicago.py
 uv run python scripts/03_count_cases.py
 uv run python scripts/04_ej_compare.py
 uv run python scripts/05_burden.py
+uv run python scripts/06_gap_sites.py
 ```
 
 The city's site blocks scripted downloads of the EJ Index workbook. `01_download.py` prints the page to open and where to save the file.
@@ -56,6 +57,7 @@ The city's site blocks scripted downloads of the EJ Index workbook. `01_download
 | `03_count_cases.py` | Builds violation cases since 2010 and what followed each one |
 | `04_ej_compare.py` | Tags EJ tracts and compares inspections and follow-through |
 | `05_burden.py` | Compares inspections with each tract's pollution burden score |
+| `06_gap_sites.py` | Profiles the sites in high-burden tracts with no inspection |
 
 Outputs go to `data/out`.
 
@@ -63,7 +65,7 @@ Outputs go to `data/out`.
 
 - Inspections per resident, with Census population counts
 - Repeat violators and penalties
-- Water permits (Clean Water Act)
+- Water permits and inspections (Clean Water Act)
 - A Streamlit app with a map and the comparison
 
 ## License

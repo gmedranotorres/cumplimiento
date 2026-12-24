@@ -21,6 +21,7 @@ ZIPS = [
 ]
 FILES = [
     ("community_areas.geojson", "https://data.cityofchicago.org/resource/igwz-8jzy.geojson"),
+    ("naics_2022_codes.xlsx", "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx"),
 ]
 
 

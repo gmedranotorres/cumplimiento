@@ -101,6 +101,30 @@ Two checks, since South Deering and New City alone got 29% of all inspections an
 
 **Gaps.** 68 of the 159 highest-burden tracts had no inspection since 2010, 23 of them with 5 or more active facilities. Those 23 are spread across 17 community areas (Near North Side has 4), and 9 are EJ tracts. None holds more than 2 larger facilities, so the next step is to check what kinds of sites they are.
 
+## 4. What is in the gap tracts
+
+The 23 highest-burden tracts with 5 or more active facilities and no air or hazardous waste inspection since 2010, compared with the 83 highest-burden tracts that had one. Script: `06_gap_sites.py`.
+
+| | Gap tracts | Inspected tracts |
+|---|---|---|
+| Active facilities | 218 (9.5 per tract) | 1,405 (16.9 per tract) |
+| Hazardous waste sites that are very small generators | 82% | 66% |
+| Hazardous waste sites that are large generators or treatment sites | 2% (3) | 6% (54) |
+| Air sites that are major or synthetic minor sources | 2% (1) | 8% (55) |
+| In violation in the last 3 years | 6 | 76 |
+
+**The gap is mostly small, everyday sites.** Sorted by name (checked by hand): transit, rail, airport and utility sites 15%, pharmacies and stores 15%, schools, parks, churches and museums 12%, office buildings and hotels 11%, gas stations 11%, metal, scrap and manufacturing 10%, auto repair and body shops 9%, dry cleaners 2%. Most are very small waste generators, which EPA and Illinois EPA rarely inspect by design.
+
+**A few sites are worth a closer look:**
+- Metal recyclers in Austin (Greenway Metal Recycling, Industrial Metals & Scrap) and small metal and plastics manufacturers in Brighton Park, Armour Square and West Town.
+- Three large hazardous waste generators with no inspection on record: the CTA South Shops in Chatham, and two in Near West Side and Irving Park.
+- The 6 sites with recent violations are all downtown buildings with water permits for cooling water (Riverside Plaza, North LaSalle, the Reid Murdoch Building, a district energy plant, a hotel tower). Their water inspections are not counted here, and 8 gap sites did have a water inspection since 2010.
+
+**Data problems this turned up:**
+- Three regional water reclamation plants (Calumet, Kirie, Egan) are placed in Near North Side, at or near the water district's headquarters. Locations can be a mailing address, not the site.
+- Several "active" sites have closed (Dominick's, Bed Bath & Beyond, Kmart, Amoco-branded stations). ECHO's active flag lags.
+- 60% of gap sites have no industry code, and office towers with boilers are often coded as manufacturing.
+
 ## Definitions
 
 - **Case (air):** one record in the ICIS-Air violation history, a federally reportable or high priority violation. Date: the earliest determination date, or the high priority "day zero".
@@ -117,4 +141,6 @@ Two checks, since South Deering and New City alone got 29% of all inspections an
 - The EJ rule uses the score's percentile. The city's alders briefing and press coverage describe it that way. Applying it to the raw score would mark only 8 tracts.
 - "Contiguous" is read as sharing a border, not only a corner.
 - The EJ Index data file is marked preliminary by the city.
+- "No inspection since 2010" means no air or hazardous waste inspection. Water inspections are not in the count yet.
+- Some facility locations are mailing addresses, and the active flag lags closures.
 - Tracts are compared by counts and rank correlations, without population: inspections per resident would need Census population counts.
