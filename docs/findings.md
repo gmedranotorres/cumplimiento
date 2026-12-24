@@ -54,6 +54,53 @@ Better questions for the next step:
 1. Is the extra attention in proportion to the burden? Compare inspections with each tract's pollution burden score from the EJ Index.
 2. Does more inspection change outcomes? Repeat violations, penalties, time to compliance.
 
+## 3. Inspections and pollution burden
+
+Each tract has a pollution burden score (0 to 10) in the Chicago EJ Index. Tracts are split into fifths by that score, about 158 each. Script: `05_burden.py`.
+
+| Burden fifth | EJ share of tracts | Facilities | Larger facilities | Share of all inspections | Inspections per facility | Share of facilities inspected |
+|---|---|---|---|---|---|---|
+| 1 (lowest) | 0% | 414 | 5 | 2% | 0.10 | 5% |
+| 2 | 7% | 507 | 6 | 3% | 0.12 | 6% |
+| 3 | 34% | 596 | 13 | 8% | 0.27 | 10% |
+| 4 | 47% | 761 | 20 | 14% | 0.39 | 12% |
+| 5 (highest) | 59% | 1,744 | 91 | 73% | 0.88 | 20% |
+
+**Inspections follow burden, and almost all of it is the highest fifth.** Those 159 tracts hold 41% of facilities and two thirds of the larger ones, and they got 73% of inspections since 2010.
+
+**But the burden score partly counts the facilities themselves.** Half of it ("environmental conditions") is built from nearby toxic release, risk management, hazardous waste and heavy industrial sites. Rank correlations across the 792 tracts:
+
+| Score | With inspections | With number of facilities | With inspections per facility |
+|---|---|---|---|
+| Pollution burden | +0.37 | +0.38 | +0.34 |
+| Environmental conditions (facility-based half) | +0.47 | +0.50 | +0.44 |
+| Environmental exposures (PM2.5, ozone, diesel, cancer risk, toxic releases, traffic, lead) | +0.14 | +0.13 | +0.14 |
+| Population characteristics (socioeconomic, health) | 0.00 | -0.09 | 0.00 |
+
+Inspections track where regulated industry is, not how polluted the air is or who lives there. That is expected, since inspections are tied to permits, but it means places with heavy traffic and diesel and few permitted sites get little inspection attention.
+
+**At the same burden, EJ or not** (inspections per facility since 2010):
+
+| Burden fifth | EJ | Rest of city |
+|---|---|---|
+| 2 | 0.23 (22 facilities) | 0.11 (485) |
+| 3 | 0.33 (181) | 0.25 (415) |
+| 4 | 0.49 (341) | 0.31 (420) |
+| 5 (highest) | 1.32 (811) | 0.50 (933) |
+
+Two checks, since South Deering and New City alone got 29% of all inspections and EJ tracts in the top fifth hold more larger facilities (56 against 35):
+
+| Share of smaller facilities inspected since 2010 | EJ | Rest of city |
+|---|---|---|
+| Fifth 3 | 10% | 9% |
+| Fifth 4 | 9% | 12% |
+| Fifth 5 | 22% | 12% |
+| Fifth 5, without South Deering and New City | 19% | 11% |
+
+**Reading.** The EJ gap is real but sits in the highest-burden tracts, the industrial corridors on the Southeast and Southwest Sides. In middle-burden tracts EJ status makes little difference, and smaller facilities in EJ tracts of the fourth fifth were, if anything, inspected a bit less (9% against 12%, small numbers).
+
+**Gaps.** 68 of the 159 highest-burden tracts had no inspection since 2010, 23 of them with 5 or more active facilities. Those 23 are spread across 17 community areas (Near North Side has 4), and 9 are EJ tracts. None holds more than 2 larger facilities, so the next step is to check what kinds of sites they are.
+
 ## Definitions
 
 - **Case (air):** one record in the ICIS-Air violation history, a federally reportable or high priority violation. Date: the earliest determination date, or the high priority "day zero".
@@ -70,3 +117,4 @@ Better questions for the next step:
 - The EJ rule uses the score's percentile. The city's alders briefing and press coverage describe it that way. Applying it to the raw score would mark only 8 tracts.
 - "Contiguous" is read as sharing a border, not only a corner.
 - The EJ Index data file is marked preliminary by the city.
+- Tracts are compared by counts and rank correlations, without population: inspections per resident would need Census population counts.
