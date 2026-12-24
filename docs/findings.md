@@ -125,6 +125,38 @@ The 23 highest-burden tracts with 5 or more active facilities and no air or haza
 - Several "active" sites have closed (Dominick's, Bed Bath & Beyond, Kmart, Amoco-branded stations). ECHO's active flag lags.
 - 60% of gap sites have no industry code, and office towers with boilers are often coded as manufacturing.
 
+## 5. Water permits (Clean Water Act)
+
+Script: `07_water.py`. 328 water permits sit in Chicago tracts, 42% of them in EJ tracts: 228 general permits (mostly industrial stormwater), 48 individual discharge permits, 28 industrial users that discharge to the sewer system, 24 other. Five permits listed at the water district's headquarters (100 E. Erie) are mailing addresses and are left out.
+
+A water **case** is an episode: consecutive quarters with a substantive violation, over a discharge limit or a single event such as a spill. Late or missing reports (2,056 permit-quarters at 95 permits) are counted apart as paperwork.
+
+**Inspections are about equal.** 30% of permits in EJ tracts and 28% elsewhere had a water inspection since 2010. Individual permits: 86% against 88%. Adding water to air and hazardous waste barely moves the earlier comparison (22% of facilities inspected in EJ tracts, 12% elsewhere).
+
+**Follow-through is not.** 123 episodes since 2010 at 38 permits. For the 116 with a full year of follow-up:
+
+| | EJ | Rest of city |
+|---|---|---|
+| Episodes with formal action within 1 year | 2% [0–12%] (n=45) | 13% [7–22%] (n=71) |
+| Episodes with formal action at any point after | 29% [18–43%] | 59% [48–70%] |
+| Episodes with no recorded action within 1 year | 82% [69–91%] | 41% [30–52%] |
+| Episodes that ended | 93% | 94% |
+
+A few permits have many episodes, so the fairer comparison is by permit:
+
+| 35 permits with an episode | EJ (13) | Rest of city (22) |
+|---|---|---|
+| Any formal action after a violation | 46% [23–71%] | 64% [43–80%] |
+| Never acted on within 1 year | 62% [36–82%] (8) | 5% [1–22%] (1) |
+
+Seven of the eight EJ permits never acted on are industrial sites on the Southeast Side along the Calumet River, in South Deering and East Side: a steel tube mill (15 episodes), a power plant, a chemical plant, a metal shredder and three bulk or rail terminals. Most permits elsewhere with violations are downtown office and hotel towers with cooling-water permits, which got warning letters or formal actions.
+
+**Reading.** This is the first place the expected gap shows up: water violations at industrial sites in EJ neighborhoods went without any recorded response far more often. The neighborhood is the same Southeast Side corridor that gets the most air inspections. The counts are small (13 permits), so this is a lead to check, not a conclusion.
+
+**Checks still to do:**
+- Single-event violations link directly to their actions. 79% of the 71 since 2010 have one, about the same in EJ tracts (78%) and elsewhere (79%). Effluent violations link the same way, but they sit in EPA's 3 GB effluent file, not downloaded yet.
+- Illinois EPA can act under state law without entering it in EPA's system. Missing actions may be missing records.
+
 ## Definitions
 
 - **Case (air):** one record in the ICIS-Air violation history, a federally reportable or high priority violation. Date: the earliest determination date, or the high priority "day zero".
@@ -136,11 +168,11 @@ The 23 highest-burden tracts with 5 or more active facilities and no air or haza
 ## Caveats
 
 - The files do not link an action to a specific violation. An action counts if it happened at the same site within a year after the violation, which can overstate follow-through at sites with many violations.
-- Inspections cover air and hazardous waste only, and only facilities active today.
-- Water permits are not included yet.
+- Inspections count only facilities active today.
+- Water permits are placed at the ECHO facility location. The water program's own coordinates are often wrong (downtown towers placed in the suburbs).
 - The EJ rule uses the score's percentile. The city's alders briefing and press coverage describe it that way. Applying it to the raw score would mark only 8 tracts.
 - "Contiguous" is read as sharing a border, not only a corner.
 - The EJ Index data file is marked preliminary by the city.
-- "No inspection since 2010" means no air or hazardous waste inspection. Water inspections are not in the count yet.
+- In sections 2 to 4, "inspection" means air or hazardous waste. Section 5 adds water.
 - Some facility locations are mailing addresses, and the active flag lags closures.
 - Tracts are compared by counts and rank correlations, without population: inspections per resident would need Census population counts.

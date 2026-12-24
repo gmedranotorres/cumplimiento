@@ -17,6 +17,7 @@ ZIPS = [
     ("echo", "ECHO_EXPORTER.csv", ECHO + "echo_exporter.zip"),
     ("icis-air", "ICIS-AIR_VIOLATION_HISTORY.csv", ECHO + "ICIS-AIR_downloads.zip"),
     ("rcra", "RCRA_VIOLATIONS.csv", ECHO + "rcra_downloads.zip"),
+    ("npdes", "NPDES_QNCR_HISTORY.csv", ECHO + "npdes_downloads.zip"),
     ("tracts", "tl_2020_17_tract.shp", "https://www2.census.gov/geo/tiger/TIGER2020/TRACT/tl_2020_17_tract.zip"),
 ]
 FILES = [
