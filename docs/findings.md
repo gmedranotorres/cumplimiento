@@ -153,9 +153,19 @@ Seven of the eight EJ permits never acted on are industrial sites on the Southea
 
 **Reading.** This is the first place the expected gap shows up: water violations at industrial sites in EJ neighborhoods went without any recorded response far more often. The neighborhood is the same Southeast Side corridor that gets the most air inspections. The counts are small (13 permits), so this is a lead to check, not a conclusion.
 
-**Checks still to do:**
-- Single-event violations link directly to their actions. 79% of the 71 since 2010 have one, about the same in EJ tracts (78%) and elsewhere (79%). Effluent violations link the same way, but they sit in EPA's 3 GB effluent file, not downloaded yet.
+**Checks:**
+- Single-event violations link directly to their actions. 79% of the 71 since 2010 have one, about the same in EJ tracts (78%) and elsewhere (79%).
+- Over-limit results, from EPA's effluent file (script `08_effluent.py`): 166 since 2010 at 17 permits. Only 2 of the 160 with a full year of follow-up have an action linked directly, both at one EJ permit. In Chicago, actions on discharge violations are recorded against the permit, not the single result, so the direct link cannot confirm or rule out the gap.
 - Illinois EPA can act under state law without entering it in EPA's system. Missing actions may be missing records.
+
+**What was over the limit differs, and that sharpens the lead.**
+
+| Over-limit results since 2010 | EJ (63) | Rest of city (97) |
+|---|---|---|
+| Median amount over the limit | 55% | 17% |
+| Main pollutants | suspended solids (29), chlorine (11), zinc (9), pH, ammonia, oil and grease | water temperature (86), pH (11) |
+
+Downtown towers mostly ran cooling water a little too warm, and most got a response. Industrial sites in EJ neighborhoods went over limits for solids, chlorine and metals by larger margins, and most got none on record.
 
 ## Definitions
 

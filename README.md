@@ -23,7 +23,7 @@ Records from 2010 to December 2026. 95% ranges in brackets.
 
 Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look.
 
-**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
+**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
 
 ## Data
 
@@ -41,7 +41,7 @@ An **EJ neighborhood** follows the city's rule: a tract whose EJ Index score is 
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/) and about 6 GB of disk space.
+Needs [uv](https://docs.astral.sh/uv/) and about 9 GB of disk space.
 
 ```bash
 uv sync
@@ -52,6 +52,7 @@ uv run python scripts/04_ej_compare.py
 uv run python scripts/05_burden.py
 uv run python scripts/06_gap_sites.py
 uv run python scripts/07_water.py
+uv run python scripts/08_effluent.py    # first run reads 16.8 GB, several minutes
 ```
 
 The city's site blocks scripted downloads of the EJ Index workbook. `01_download.py` prints the page to open and where to save the file.
@@ -65,6 +66,7 @@ The city's site blocks scripted downloads of the EJ Index workbook. `01_download
 | `05_burden.py` | Compares inspections with each tract's pollution burden score |
 | `06_gap_sites.py` | Profiles the sites in high-burden tracts with no inspection |
 | `07_water.py` | Adds water permits: inspections, violation episodes and follow-through |
+| `08_effluent.py` | Checks over-limit discharges against EPA's effluent file (keeps only Chicago's rows) |
 
 Outputs go to `data/out`.
 
@@ -72,7 +74,7 @@ Outputs go to `data/out`.
 
 - Inspections per resident, with Census population counts
 - Repeat violators and penalties
-- Effluent violations linked directly to their actions (EPA's effluent file)
+- What Illinois EPA did on the Southeast Side water violations, from state records
 - A Streamlit app with a map and the comparison
 
 ## License

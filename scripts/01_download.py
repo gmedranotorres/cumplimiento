@@ -24,6 +24,10 @@ FILES = [
     ("community_areas.geojson", "https://data.cityofchicago.org/resource/igwz-8jzy.geojson"),
     ("naics_2022_codes.xlsx", "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx"),
 ]
+# Kept zipped: 3 GB that unpacks to 16.8 GB. 08_effluent.py reads only Chicago's rows from it.
+ZIPPED = [
+    ("npdes-eff/npdes_eff_downloads.zip", ECHO + "npdes_eff_downloads.zip"),
+]
 
 
 def fetch(url: str) -> bytes:
@@ -47,6 +51,17 @@ def main() -> None:
                     continue
                 with z.open(member) as src, open(target / name, "wb") as dst:
                     shutil.copyfileobj(src, dst)
+
+    for name, url in ZIPPED:
+        target = RAW / name
+        if target.exists():
+            print(f"have {name}")
+            continue
+        print(f"downloading {url} (large) ...")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        request = urllib.request.Request(url, headers={"User-Agent": "cumplimiento-data-download"})
+        with urllib.request.urlopen(request) as response, open(target, "wb") as dst:
+            shutil.copyfileobj(response, dst, length=1 << 20)
 
     for name, url in FILES:
         if (RAW / name).exists():
