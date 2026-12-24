@@ -229,4 +229,12 @@ an action to a specific violation, so this can overstate follow-through at sites
 **Limits.** Inspections cover facilities active today. Penalties are in dollars of the year they were set. Some facility
 locations are mailing addresses. "Never acted on" means no action in public U.S. EPA or Illinois EPA data. Water counts
 are small, so the water result is a lead to check, not a conclusion.
+
+**Full findings and code.** Every table, definition and caveat is in
+[docs/findings.md](https://github.com/gmedranotorres/vigilancia-chicago/blob/main/docs/findings.md), and the scripts that build them are in the
+[repository](https://github.com/gmedranotorres/vigilancia-chicago).
 """)
+
+st.divider()
+st.caption("Code and full findings on [GitHub](https://github.com/gmedranotorres/vigilancia-chicago) · Data: U.S. EPA ECHO, City of Chicago, U.S. Census Bureau · "
+           "Built by Gabriela Medrano T")
