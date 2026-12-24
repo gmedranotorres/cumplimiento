@@ -23,7 +23,7 @@ Records from 2010 to December 2026. 95% ranges in brackets.
 
 Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look.
 
-**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
+**Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Illinois EPA does record its water actions in EPA's system, so this is not just missing state records; the responses that came were mostly from U.S. EPA in 2021–2025, more than a year late. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
 
 ## Data
 
@@ -74,7 +74,7 @@ Outputs go to `data/out`.
 
 - Inspections per resident, with Census population counts
 - Repeat violators and penalties
-- What Illinois EPA did on the Southeast Side water violations, from state records
+- A records (FOIA) request to Illinois EPA for the Southeast Side water compliance files
 - A Streamlit app with a map and the comparison
 
 ## License

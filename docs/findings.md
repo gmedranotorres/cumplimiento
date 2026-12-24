@@ -156,7 +156,27 @@ Seven of the eight EJ permits never acted on are industrial sites on the Southea
 **Checks:**
 - Single-event violations link directly to their actions. 79% of the 71 since 2010 have one, about the same in EJ tracts (78%) and elsewhere (79%).
 - Over-limit results, from EPA's effluent file (script `08_effluent.py`): 166 since 2010 at 17 permits. Only 2 of the 160 with a full year of follow-up have an action linked directly, both at one EJ permit. In Chicago, actions on discharge violations are recorded against the permit, not the single result, so the direct link cannot confirm or rule out the gap.
-- Illinois EPA can act under state law without entering it in EPA's system. Missing actions may be missing records.
+- Illinois EPA can act under state law without entering it in EPA's system. Checked December 2026 (below): for these permits it does enter its water actions, so missing records are an unlikely explanation.
+
+**State records for the eight Southeast Side permits** (checked December 23, 2026):
+
+- **Illinois EPA records its water actions in EPA's system.** State warning letters and consent orders appear for these same permits: PVS Chemical (consent order 1998), Chicago Shredding (letter 2012, consent order 2014), Chicago Rail and Port (letters 2019 and 2021, consent order 2019).
+- **Illinois EPA Document Explorer** (the agency's online archive) has only permit documents from the Bureau of Water for these facilities, and no water compliance or enforcement files. It also has none for KCBX, which does have a recorded water action, so the archive is incomplete for enforcement and settles nothing either way.
+- **Pollution Control Board and Attorney General:** no water enforcement case naming any of the eight turned up. The Board's case search could not be queried directly, so this rests on searches of its published filings.
+- **What did happen, from EPA's own records:**
+
+| Permit | Violations since 2010 | Inspections | Actions on record |
+|---|---|---|---|
+| Atlas Tube (steel tubes) | 15 episodes, 2010–2021 | state 2011, 2013; U.S. EPA 2022 | U.S. EPA letter, Dec 2022 |
+| Calumet Energy (power plant) | 7 episodes, 2011–2025 | state 2011–2019 (6); U.S. EPA 2022 | none |
+| PVS Chemical | 2012–2014 | state 2010–2016; U.S. EPA 2019 | none since the 1998 order |
+| Midwest Generation Fisk (power plant, closed 2012) | 2010–2011 | state 2010–2012 | none |
+| Chicago Shredding | 2010 | state 2012, 2017 | state letter 2012, consent order 2014 |
+| Beelman River Terminals | to 2023 | state 2011, 2016; U.S. EPA 2023 | U.S. EPA compliance order, Apr 2025 |
+| Midwest Marine Terminals | to 2022 | U.S. EPA 2021 | U.S. EPA compliance order, Apr 2023 |
+| Chicago Rail and Port | 2025 | state 2025 | earlier state letters and order (2019–2021) |
+
+**Reading.** The sites were inspected, mostly by Illinois EPA, but responses to discharge violations were rare and late. When responses came, most were from U.S. EPA during its 2021–2025 focus on Southeast Chicago, more than a year after the violations. Atlas Tube and Calumet Energy went over their limits for years with no state action on record. The last open question is what is in Illinois EPA's paper files, which only a records (FOIA) request can answer.
 
 **What was over the limit differs, and that sharpens the lead.**
 
