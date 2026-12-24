@@ -1,0 +1,36 @@
+NPDES_ID,FACILITY_NAME,ej,area,ptype,episodes,first,last,never_acted_1y,formal_ever
+IL0076627,ZEKELMAN INDUSTRIES INC - ATLAS TUBE DIVISION,true,South Deering,individual permit,15,2010-04-01,2021-04-01,true,false
+IL0075108,CALUMET ENERGY LLC,true,South Deering,individual permit,7,2011-04-01,2025-07-01,true,false
+IL0002178,MIDWEST GENERATION LLC,true,Lower West Side,individual permit,2,2010-01-01,2011-01-01,true,false
+IL0002640,PVS CHEMICAL SOLUTIONS INC,true,South Deering,individual permit,2,2012-10-01,2014-07-01,true,false
+ILR005489,"BEELMAN RIVER TERMINALS, INC",true,South Deering,general permit (mostly stormwater),1,2023-10-01,2023-10-01,true,true
+ILR006487,CRONIMET CORPORATION,false,Lower West Side,general permit (mostly stormwater),1,2022-01-01,2022-01-01,true,false
+IL0080120,CHICAGO RAIL AND PORT LLC,true,East Side,individual permit,1,2025-07-01,2025-07-01,true,false
+ILR006553,MIDWEST MARINE TERMINALS,true,South Deering,general permit (mostly stormwater),1,2022-04-01,2022-04-01,true,true
+ILR002811,CHICAGO SHREDDING LTD. PTNSHP.,true,South Deering,general permit (mostly stormwater),1,2010-01-01,2010-01-01,true,true
+IL0035726,W-Z NMA OFFICE OWNER VIII LLC,false,Near North Side,individual permit,10,2010-10-01,2024-10-01,false,false
+IL0077810,300 NORTH LASALLE LLC,false,Near North Side,individual permit,8,2010-07-01,2024-01-01,false,false
+IL0004936,PRUDENTIAL PLAZA,false,Loop,individual permit,7,2010-01-01,2024-04-01,false,true
+IL0073741,MPEA ENERGY CENTER,false,Near South Side,individual permit,7,2013-04-01,2024-04-01,false,true
+IL0079600,THE SHERWIN-WILLIAMS COMPANY,true,Riverdale,individual permit,6,2013-07-01,2019-01-01,false,true
+IL0066605,RIVER EAST PLAZA FKA NORTH PIER TERMINAL,false,Near North Side,individual permit,6,2013-07-01,2023-01-01,false,true
+IL0026531,ILLINOIS CENTER - ONE BUILDING,false,Loop,individual permit,5,2010-01-01,2018-01-01,false,true
+IL0005215,400 CONDOMINIUM ASSOCIATION,false,Loop,individual permit,4,2010-01-01,2022-07-01,false,true
+IL0036889,350 NORTH ORLEANS,false,Near North Side,individual permit,4,2010-07-01,2017-01-01,false,true
+IL0035491,REID MURDOCH BUILDING,false,Near North Side,individual permit,3,2010-07-01,2021-01-01,false,true
+IL0028061,MWRDGC CALUMET WRP,true,Riverdale,individual permit,3,2023-04-01,2025-04-01,false,true
+IL0002593,CALUMET TRANSLOAD RAILROAD LLC,true,South Deering,individual permit,3,2010-04-01,2013-10-01,false,false
+IL0071625,KCBX TERMINALS COMPANY,true,South Deering,individual permit,2,2013-10-01,2014-07-01,false,true
+IL0002879,WRIGLEY BUILDING,false,Near North Side,individual permit,2,2015-01-01,2018-07-01,false,true
+IL0079812,TRUMP INTERNATIONAL HOTEL AND TOWER,false,Near North Side,individual permit,2,2017-07-01,2023-04-01,false,true
+IL0001996,"CHICAGO, CITY OF",false,Near North Side,individual permit,2,2010-07-01,2018-07-01,false,false
+IL0049239,120 SOUTH RIVERSIDE PLAZA,false,Near West Side,individual permit,2,2010-07-01,2018-04-01,false,true
+IL0037613,CENTRIO CHICAGO LLC - PLANT 5,false,Near North Side,individual permit,1,2022-04-01,2022-04-01,false,false
+IL0002054,LASALLE WACKER BLDG,false,Loop,individual permit,1,2016-10-01,2016-10-01,false,true
+IL0005070,"DUS MANAGEMENT INC AS AGENT FOR WACKER GP, INC",false,Loop,individual permit,1,2010-07-01,2010-07-01,false,true
+IL0063851,RIVER CITY FACILITIES,false,Loop,individual permit,1,2021-10-01,2021-10-01,false,false
+IL0002852,10 SOUTH RIVERSIDE PLAZA,false,Near West Side,individual permit,1,2010-01-01,2010-01-01,false,false
+IL0037621,CIVIC OPERA BUILDING,false,Loop,individual permit,1,2014-04-01,2014-04-01,false,true
+IL0002429,CITY OF CHICAGO,true,South Shore,individual permit,1,2017-10-01,2017-10-01,false,false
+IL0035173,333 BUILDING CORPORATION,false,Loop,individual permit,1,2018-04-01,2018-04-01,false,true
+IL0037711,ONE EAST WACKER,false,Loop,individual permit,1,2018-04-01,2018-04-01,false,false

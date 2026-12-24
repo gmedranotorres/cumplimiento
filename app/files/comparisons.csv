@@ -1,0 +1,13 @@
+measure,group,k,n,share,low,high
+Facilities inspected at least once,EJ neighborhoods,294,1351,0.2176,0.1964,0.2404
+Facilities inspected at least once,Rest of the city,308,2635,0.1169,0.1052,0.1297
+Air violations with formal action within a year,EJ neighborhoods,81,136,0.5956,0.5116,0.6743
+Air violations with formal action within a year,Rest of the city,73,128,0.5703,0.4837,0.6528
+Water permits inspected at least once,EJ neighborhoods,41,138,0.2971,0.2272,0.378
+Water permits inspected at least once,Rest of the city,53,190,0.2789,0.22,0.3466
+Water permits with a violation never acted on within a year,EJ neighborhoods,8,13,0.6154,0.3552,0.8229
+Water permits with a violation never acted on within a year,Rest of the city,1,22,0.0455,0.0081,0.218
+Violating sites with 2 or more cases,EJ neighborhoods,46,117,0.3932,0.3094,0.4837
+Violating sites with 2 or more cases,Rest of the city,50,132,0.3788,0.3006,0.4639
+Violating sites that paid a penalty,EJ neighborhoods,41,117,0.3504,0.27,0.4404
+Violating sites that paid a penalty,Rest of the city,27,132,0.2045,0.1446,0.2812

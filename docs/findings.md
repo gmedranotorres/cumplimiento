@@ -216,7 +216,7 @@ In the top three fifths, EJ tracts get more inspections per resident, yet a larg
 
 ## 7. Repeat violators and penalties
 
-A site is an ECHO facility, or a water permit with no facility record. Cases are the air, hazardous waste and water cases from sections 2 and 5: 471 since 2010, at 249 sites. Penalties come from each program's formal actions settled since 2010, in dollars of the year they were set. Hazardous waste uses the final penalty, not the proposed one.
+A site is an ECHO facility, or a water permit with no facility record. Cases are the air, hazardous waste and water cases from sections 2 and 5: 471 since 2010, at 249 sites. Penalties come from each program's formal actions settled since 2010, in dollars of the year they were set. Hazardous waste uses the final penalty, not the proposed one. The air file often holds two records for one settlement (same site, date and amount); these are counted once.
 
 **Repeat violation looks the same in both groups.**
 
@@ -234,13 +234,13 @@ A site is an ECHO facility, or a water permit with no facility record. Cases are
 | Air violators penalized in air | 27 of 79 | 20 of 85 |
 | Hazardous waste violators penalized in waste | 10 of 37 | 2 of 31 |
 | Water violators penalized in water | 2 of 14 | 4 of 23 |
-| Single-site penalties: count, median | 62, $25,000 | 39, $15,300 |
-| Single-site penalties of $100,000 or more | 16 | 5 |
-| Single-site penalty total | $5.3 million | $2.4 million |
+| Single-site penalties: count, median | 56, $22,526 | 35, $15,300 |
+| Single-site penalties of $100,000 or more | 14 | 5 |
+| Single-site penalty total | $4.7 million | $2.3 million |
 
 Six more penalized actions ($1.7 million counted once) name other sites too, such as chain-wide orders for grocery stores, one order for two power plants under the same owner, and the sewer overflow settlement shared by the water district and the city. Their amounts may cover all the sites, so they are left out of the medians and totals above.
 
-Counting every penalized action once, U.S. EPA set most of the penalty money in EJ neighborhoods: 41 penalized actions and $5.0 million, against 24 state actions and $0.9 million. Elsewhere the state set more penalties (26 against 16), U.S. EPA the larger amounts.
+Counting every penalized action once, U.S. EPA set most of the penalty money in EJ neighborhoods: 34 penalized actions and $4.3 million, against 24 state actions and $0.9 million. Elsewhere the state set more penalties (24 against 15), U.S. EPA the larger amounts.
 
 **Most cases since 2010.**
 
@@ -248,7 +248,7 @@ Counting every penalized action once, U.S. EPA set most of the penalty money in 
 |---|---|---|---|---|---|---|
 | Atlas Tube | South Deering | yes | 16 | 1 / 0 / 15 | 0 | $0 |
 | W-Z NMA Office Owner VIII | Near North Side | no | 10 | 0 / 0 / 10 | 0 | $0 |
-| South Chicago Property Development | East Side | yes | 9 | 9 / 0 / 0 | 3 | $708,000 |
+| South Chicago Property Development | East Side | yes | 9 | 9 / 0 / 0 | 2 | $358,000 |
 | Calumet Energy Power Station | South Deering | yes | 8 | 0 / 0 / 8 | 0 | $0 |
 | 300 North LaSalle | Near North Side | no | 8 | 0 / 0 / 8 | 0 | $0 |
 | Fleischmann's Vinegar | New City | yes | 7 | 7 / 0 / 0 | 3 | $424,364 |

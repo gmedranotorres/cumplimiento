@@ -2,9 +2,9 @@
 
 **When an environmental violation is found at a Chicago facility, what happens next, and does it depend on the neighborhood?**
 
-Cumplimiento ("compliance" in Spanish) follows EPA and Illinois EPA enforcement records for Chicago's air and hazardous waste facilities. It compares the city's environmental justice (EJ) neighborhoods with the rest of the city on two things: who gets inspected, and whether violations lead to formal action and a return to compliance.
+Cumplimiento ("compliance" in Spanish) follows U.S. EPA and Illinois EPA enforcement records for Chicago's air, water and hazardous waste facilities. It compares the city's environmental justice (EJ) neighborhoods with the rest of the city on who gets inspected, whether violations lead to formal action and penalties, and which sites keep violating.
 
-Work in progress. The data pipeline and first comparison are done. The interactive app is next.
+The analysis is done, and a map app lets you explore it: see [The app](#the-app).
 
 ## First results
 
@@ -28,6 +28,17 @@ Records from 2010 to December 2026. 95% ranges in brackets.
 Facilities in EJ neighborhoods are inspected about twice as often, also when larger facilities are compared only with larger ones and smaller with smaller. What follows an air violation is about the same in both groups. Sites violate again about as often in both, but violators in EJ neighborhoods are more likely to pay a penalty (35% against 20%), and pay more, mostly through U.S. EPA. Hazardous waste violations are too few (93 since 2010) to compare. Inspections follow where regulated industry is: the highest-burden fifth of tracts got 73% of all inspections, and the EJ gap sits there, not in middle-burden tracts. Tracts with bad air from traffic and diesel but few permitted sites get little attention: 55% of residents in the highest-exposure fifth live in a tract with no inspection since 2010. Per resident, EJ neighborhoods get four times the inspections, but these cluster in a few industrial tracts, and 60% of EJ residents live in a tract that had none. The high-burden tracts with no inspection are mostly small, everyday sites (pharmacies, gas stations, auto shops, schools, office towers), with a few metal recyclers and large waste generators worth a closer look.
 
 **Water is the exception.** Water permits are inspected about equally, but of 13 permits in EJ neighborhoods with a water violation, 8 never had a recorded response within a year, against 1 of 22 elsewhere. Seven of the eight are industrial sites along the Calumet River on the Southeast Side. Their over-limit discharges were larger (median 55% over the limit, against 17%) and were solids, chlorine and metals, while violations elsewhere were mostly warm cooling water from downtown towers. Illinois EPA does record its water actions in EPA's system, so this is not just missing state records; the responses that came were mostly from U.S. EPA in 2021–2025, more than a year late. None of these sites paid a water penalty since 2010; nor did the downtown towers with the most water violations, so water penalties are rare citywide. Small numbers, so a lead to check. Details, definitions and caveats: [docs/findings.md](docs/findings.md).
+
+## The app
+
+A Streamlit app with a map of every tract and regulated facility, shaded by EJ status, pollution burden or inspections per resident. Hover a tract or a facility for its numbers. Other tabs compare EJ neighborhoods with the rest of the city (with 95% ranges), and list the repeat violators, water permits and penalties, searchable by site or community area.
+
+```bash
+uv sync
+uv run streamlit run app/streamlit_app.py
+```
+
+It reads the small files in `app/files` (public data, under 1 MB), so it runs without the full download.
 
 ## Data
 
@@ -60,6 +71,7 @@ uv run python scripts/07_water.py
 uv run python scripts/08_effluent.py    # first run reads 16.8 GB, several minutes
 uv run python scripts/09_per_resident.py
 uv run python scripts/10_repeat_penalties.py
+uv run python scripts/11_app_files.py      # refreshes the app's files
 ```
 
 The city's site blocks scripted downloads of the EJ Index workbook. `01_download.py` prints the page to open and where to save the file.
@@ -76,12 +88,15 @@ The city's site blocks scripted downloads of the EJ Index workbook. `01_download
 | `08_effluent.py` | Checks over-limit discharges against EPA's effluent file (keeps only Chicago's rows) |
 | `09_per_resident.py` | Inspections, facilities and violations per resident, with 2020 Census population |
 | `10_repeat_penalties.py` | Repeat violators and penalties from each program's formal actions |
+| `11_app_files.py` | Writes the small files the app reads to `app/files` |
+| `app/streamlit_app.py` | The map app |
 
 Outputs go to `data/out`.
 
 ## Next
 
-- A Streamlit app with a map and the comparison
+- Publish the app online (Streamlit Community Cloud)
+- Refresh with each quarterly ECHO release
 
 ## License
 

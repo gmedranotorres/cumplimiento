@@ -1,0 +1,106 @@
+name,area,ej,program,agency,date,penalty,n_sites,kind
+CD ONE PRICE CLEANERS,Austin,false,air,State,2026-08-06,10000.0,1,Judicial
+MORTON SALT INC,West Town,false,water,U.S. EPA,2026-07-06,153000.0,1,CWA 309G2B AO For Class II Penalties
+US PLATING CO,South Lawndale,true,waste,U.S. EPA,2026-06-04,15614.0,1,FINAL 3008(A) COMPLIANCE ORDER
+GREENWOOD MOTOR LINES DBA R+L CARRIERS,South Lawndale,true,waste,U.S. EPA,2026-04-29,7500.0,1,3008(a) EXPEDITED SETTLEMENT AGREEMENT
+A FINKL & SONS CO,Burnside,true,air,State,2025-12-11,125000.0,1,Judicial
+ACCU LABS INC,Brighton Park,true,waste,U.S. EPA,2025-09-08,90000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+"PVS CHEMICAL, INC.",South Deering,true,air,U.S. EPA,2025-08-07,174000.0,1,Administrative - Formal
+NACME STEEL PROCESSING LLC,West Pullman,false,air,U.S. EPA,2025-08-07,49900.0,1,Administrative - Formal
+MACY'S NORTH,Loop,false,air,State,2025-06-26,8000.0,1,Judicial
+IMPERIAL ZINC CORP,Pullman,true,air,State,2025-06-26,87500.0,1,Judicial
+FS07 O'HARE AIRPORT AMC FUEL SITE CITY OF CHICAGO,Ohare,false,air,State,2025-06-02,15300.0,1,Judicial
+ALTOM TRANSPORT INC,Garfield Ridge,true,waste,State,2025-03-24,6000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+MENASHA PACKAGING CO LLC,Hermosa,false,air,State,2025-03-20,37500.0,1,Judicial
+DAVIES PLATING INC,West Town,false,waste,U.S. EPA,2025-02-25,5000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+ALTOM TRANSPORT INC,Garfield Ridge,true,waste,State,2024-12-24,10000.0,1,INITIAL 3008(A) COMPLIANCE
+ARDAGH METAL BEVERAGE USA INC,New City,false,air,U.S. EPA,2024-12-19,135000.0,1,Administrative - Formal
+SKOLNIK INDUSTRIES INC,Archer Heights,true,waste,U.S. EPA,2024-03-20,5000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+ELG METALS,South Deering,true,water,U.S. EPA,2024-03-11,17443.0,1,CWA 309G2A AO For Class I Penalties
+FLEISCHMANN'S VINEGAR CO INC,New City,true,air,U.S. EPA,2024-03-05,414364.0,1,Administrative - Formal
+FERRARA CANDY CO,South Lawndale,true,air,State,2024-01-18,13300.0,1,Judicial
+KAPPA PRODUCTS CORP,Pullman,true,air,State,2023-10-19,32000.0,1,Judicial
+COLOR COMMUNICATIONS INC,North Lawndale,true,waste,U.S. EPA,2023-09-11,3375.0,1,FINAL 3008(A) COMPLIANCE ORDER
+"COLOR COMMUNICATIONS, INC.",North Lawndale,true,waste,U.S. EPA,2023-09-11,3375.0,1,FINAL 3008(A) COMPLIANCE ORDER
+NEWLY WEDS FOODS INC,Hermosa,false,air,State,2023-09-05,755000.0,1,Judicial
+SOUTH WATER FILTRATION PLANT,South Shore,true,waste,U.S. EPA,2022-08-08,12329.0,1,FINAL 3008(A) COMPLIANCE ORDER
+HOLY CROSS HOSPITAL,Chicago Lawn,true,air,State,2022-04-07,5000.0,1,Judicial
+CYGNUS CORP,Riverdale,true,waste,U.S. EPA,2021-09-01,11472.0,1,FINAL 3008(A) COMPLIANCE ORDER
+GII LLC,Lincoln Park,false,air,U.S. EPA,2021-08-24,500000.0,1,Administrative - Formal
+REID MURDOCH BUILDING,Near North Side,false,water,State,2020-12-17,10000.0,1,State Administrative Order of Consent
+350 NORTH ORLEANS,Near North Side,false,water,State,2020-10-22,35000.0,1,Civil Judicial Action
+UNION PARTNERS UPX CORP DBA LAMINATION SPECIALITIES CORP LLC,Near West Side,false,air,State,2020-09-08,30000.0,1,Judicial
+175 W JACKSON LLC,Loop,false,air,State,2020-08-13,5000.0,1,Judicial
+COLOR COMMUNICATIONS INC,North Lawndale,true,waste,U.S. EPA,2020-07-27,5000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+AMERICAN ZINC RECYCLING,South Deering,true,air,U.S. EPA,2020-07-13,1054000.0,1,Judicial
+WHEATLAND TUBE CO - CHICAGO DIV,New City,true,air,U.S. EPA,2020-04-27,205558.0,1,Administrative - Formal
+BWAY CORP,South Lawndale,true,air,U.S. EPA,2019-09-30,140000.0,1,Administrative - Formal
+CLEAN HARBORS RECYCLING SERVICES INC - CHICAGO FACILITY,New City,false,air,U.S. EPA,2019-08-30,405000.0,2,Judicial
+METAL MANAGEMENT MIDWEST INC,Lower West Side,true,air,U.S. EPA,2018-12-20,225000.0,1,Administrative - Formal
+INSIGHT HOSPITAL & MEDICAL CTR,Near South Side,false,air,State,2018-09-07,12500.0,1,Judicial
+ALLIED METAL CO,Humboldt Park,true,air,State,2018-06-22,10000.0,1,Judicial
+FISK ELECTRIC GENERATING STATION,Lower West Side,true,air,U.S. EPA,2018-05-10,500000.0,6,Judicial
+CRAWFORD ELECTRIC GENERATING STATION,South Lawndale,true,air,U.S. EPA,2018-05-10,500000.0,6,Judicial
+MOUNT SINAI HOSPITAL,North Lawndale,true,air,State,2018-05-01,2500.0,1,Judicial
+REHABILITATION INSTITUTE OF CHICAGO,Near North Side,false,air,State,2018-04-19,2500.0,1,Judicial
+AUTO BUMPER HOUSE & PARTS INC,Auburn Gresham,true,air,U.S. EPA,2017-09-25,25226.0,1,Administrative - Formal
+JP MORGAN CHASE,Loop,false,air,U.S. EPA,2017-09-19,230392.0,1,Administrative - Formal
+PACKAGING CORP OF AMERICA,Austin,true,air,State,2017-05-18,10000.0,1,Judicial
+KNIGHT PACKING GROUP INC,West Lawn,true,air,State,2017-02-17,60000.0,1,Judicial
+KCBX TERMINALS CO,South Deering,true,air,State,2017-01-04,27500.0,1,Judicial
+WELSCH READY MIX PLANT,Lower West Side,true,air,U.S. EPA,2016-12-28,20000.0,1,Administrative - Formal
+TRADER JOE'S,Near North Side,false,air,U.S. EPA,2016-12-15,51876.0,47,Judicial
+TRADER JOE'S,Loop,false,air,U.S. EPA,2016-12-15,51876.0,47,Judicial
+TRADER JOE'S,Lincoln Park,false,air,U.S. EPA,2016-12-15,51876.0,47,Judicial
+TRADER JOE'S,Lincoln Park,false,air,U.S. EPA,2016-12-15,51876.0,47,Judicial
+TRADER JOE'S,North Center,false,air,U.S. EPA,2016-12-15,51876.0,47,Judicial
+SH BELL,East Side,true,air,U.S. EPA,2016-12-05,100000.0,1,Judicial
+PULLMAN INNOVATIONS (FORMERLY AGRI-FINE CORPORATION),South Deering,true,air,State,2016-11-14,80000.0,1,Judicial
+IMPERIAL ZINC CORP,Pullman,true,air,U.S. EPA,2016-11-09,25000.0,1,Administrative - Formal
+BIMBO QSR CHICAGO LLC,Mckinley Park,true,air,State,2016-10-31,172500.0,1,Judicial
+BIMBO QSR CHICAGO LLC,Mckinley Park,true,air,U.S. EPA,2016-10-31,345000.0,1,Judicial
+ANDERSON-SHUMAKER CO,Austin,true,air,State,2016-08-15,15000.0,1,Judicial
+OZINGA READY MIX - 103RD ST PLANT,South Deering,true,air,U.S. EPA,2016-06-30,37689.0,2,Administrative - Formal
+OZINGA READY-MIX CONCRETE - CHINATOWN,Lower West Side,true,air,U.S. EPA,2016-06-30,37689.0,2,Administrative - Formal
+ADELMANS RESOURCE SOLUTIONS,South Deering,true,air,U.S. EPA,2016-03-10,15000.0,1,Administrative - Formal
+BLOOMER CHOCOLATE COMPANY,West Town,false,air,State,2015-10-23,10000.0,1,Judicial
+NACME STEEL PROCESSING LLC,West Pullman,false,air,State,2015-09-17,7500.0,1,Judicial
+KCBX TERMINALS CO,South Deering,true,water,State,2015-09-15,35000.0,1,Civil Judicial Action
+FLEISCHMANN'S VINEGAR CO INC,New City,true,air,State,2015-09-03,5000.0,1,Judicial
+GOLD STANDARD BAKERY,Brighton Park,true,air,State,2015-04-16,25000.0,1,Judicial
+LINDAHL BROTHERS INC,South Lawndale,true,air,U.S. EPA,2014-12-10,6000.0,1,Administrative - Formal
+MACY'S NORTH,Loop,false,air,State,2014-11-06,5000.0,1,Judicial
+COSTCO WHOLESALE CORP,Lincoln Park,false,air,U.S. EPA,2014-11-05,31331.0,41,Judicial
+COSTCO WHOLESALE - BEDFORD PARK,West Lawn,true,air,U.S. EPA,2014-11-05,31331.0,41,Judicial
+SOUTH CHICAGO PROPERTY DEVELOPMENT,East Side,true,air,State,2014-08-21,8000.0,1,Judicial
+EMPIRE HARD CHROME INC,Near West Side,true,air,U.S. EPA,2014-08-06,45000.0,1,Administrative - Formal
+DRAW DRAPE CLEANERS INC,North Center,false,air,State,2014-07-03,10000.0,1,Judicial
+UNIVERSITY OF ILLINOIS - CHICAGO,Near West Side,false,air,State,2014-05-01,5000.0,1,Judicial
+400 CONDOMINIUM ASSOCIATION,Loop,false,water,State,2014-04-06,5000.0,1,State Administrative Order of Consent
+"CHICAGO CSO, CITY OF",Loop,false,water,U.S. EPA,2014-01-06,675000.0,8,Civil Judicial Action
+METROPOLITAN WATER RECLAMATION,Riverdale,true,water,U.S. EPA,2014-01-06,675000.0,8,Civil Judicial Action
+FLEISCHMANN'S VINEGAR CO INC,New City,true,air,State,2013-12-10,5000.0,1,Judicial
+CLEAN HARBORS RECYCLING SERVICES INC - CHICAGO FACILITY,New City,false,waste,U.S. EPA,2013-09-23,73026.0,1,FINAL 3008(A) COMPLIANCE ORDER
+BWAY CORP,South Lawndale,true,air,U.S. EPA,2013-09-19,125000.0,1,Administrative - Formal
+WORLDS FINEST CHOCOLATE INC,Archer Heights,true,air,State,2013-09-17,10000.0,1,Judicial
+HOLCIM (US) INC,South Deering,true,air,State,2013-08-20,234.0,1,Administrative - Formal
+H KRAMER & CO,Lower West Side,false,air,U.S. EPA,2013-03-28,35000.0,1,Judicial
+H KRAMER & CO,Lower West Side,false,air,U.S. EPA,2013-03-28,17500.0,1,Judicial
+RICHARD J DALEY CENTER,Loop,false,air,State,2012-12-27,5000.0,1,Judicial
+"PVS CHEMICAL, INC.",South Deering,true,waste,U.S. EPA,2012-12-18,100900.0,1,FINAL 3008(A) COMPLIANCE ORDER
+TRUMP INTERNATIONAL HOTEL AND TOWER,Near North Side,false,water,State,2012-12-18,46000.0,1,State Administrative Order of Consent
+SOUTH CHICAGO PROPERTY DEVELOPMENT,East Side,true,air,U.S. EPA,2012-10-23,350000.0,1,Judicial
+MEYER STEEL DRUM INC,South Lawndale,true,air,U.S. EPA,2012-09-26,50000.0,1,Administrative - Formal
+540 WEST MADISON OWNER LLC,Near West Side,false,air,State,2012-07-12,15600.0,1,Judicial
+BERTEAU-LOWELL PLATING PLATING INC,Logan Square,false,air,State,2012-06-07,1000.0,1,Judicial
+SH BELL,East Side,true,air,State,2012-05-17,15000.0,1,Judicial
+BERTEAU-LOWELL PLATING PLATING INC,Logan Square,false,water,State,2012-03-27,1000.0,1,State Administrative Order of Consent
+COLUMBUS FOODS,Humboldt Park,false,air,State,2012-01-19,50000.0,1,Judicial
+SPRAYLAT CORP IL,South Deering,true,waste,U.S. EPA,2011-10-24,24875.0,1,FINAL 3008(A) COMPLIANCE ORDER
+R S OWENS AND COMPANY,Jefferson Park,false,air,U.S. EPA,2011-09-28,1200.0,1,Administrative - Formal
+ALLIED METAL CO,Humboldt Park,true,air,U.S. EPA,2011-07-27,92210.0,1,Judicial
+SCHULZE & BURCH BISCUIT CO,Bridgeport,false,air,U.S. EPA,2011-07-27,19425.0,1,Administrative - Formal
+APOLLO PLASTICS,Jefferson Park,false,air,State,2011-07-21,30946.0,1,Judicial
+RELIABLE GALVANIZING CO INC,Auburn Gresham,true,waste,U.S. EPA,2011-06-27,20178.0,1,FINAL 3008(A) COMPLIANCE ORDER
+SPECIFIED PLATING CO,West Garfield Park,true,waste,U.S. EPA,2011-02-17,5000.0,1,FINAL 3008(A) COMPLIANCE ORDER
+NICHEM CORP,New City,true,waste,State,2010-05-07,175000.0,1,FINAL CIVIL JUDICIAL ACTION FOR COMPLIANCE AND/OR MONETARY PENALTY

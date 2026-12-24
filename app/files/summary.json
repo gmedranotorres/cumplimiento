@@ -1,0 +1,47 @@
+{
+ "tracts": {
+  "other": 559,
+  "ej": 233
+ },
+ "residents": {
+  "other": 2005649,
+  "ej": 755158
+ },
+ "facilities": {
+  "other": 2635,
+  "ej": 1351
+ },
+ "inspected": {
+  "other": 0.1169,
+  "ej": 0.2176
+ },
+ "per_1k": {
+  "other": 0.4472,
+  "ej": 1.8486
+ },
+ "no_insp_residents": {
+  "ej": 0.5962,
+  "other": 0.7186
+ },
+ "penalized": {
+  "other": 0.2045,
+  "ej": 0.3504
+ },
+ "violating_sites": {
+  "ej": 117,
+  "other": 132
+ },
+ "water_never": {
+  "other": 0.0455,
+  "ej": 0.6154
+ },
+ "water_never_n": {
+  "other": 1,
+  "ej": 8
+ },
+ "water_permits_n": {
+  "ej": 13,
+  "other": 22
+ },
+ "data_through": "December 20, 2026"
+}

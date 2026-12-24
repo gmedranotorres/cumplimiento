@@ -4,7 +4,8 @@ Run after 08_effluent.py. A site is an ECHO facility (registry id), or a water p
 record. Violation cases are the air, hazardous waste and water cases built in 03, 04 and 07. Penalties come from the
 formal actions files of each program, settled since 2010, in dollars of the year they were set (no inflation
 adjustment). Hazardous waste uses the final penalty, not the proposed one. An action that names more than one site
-in the country may carry one total for all of them: those are counted, but shown apart.
+in the country may carry one total for all of them: those are counted, but shown apart. Records with the same
+site, program, date and amount are one action entered twice, and are counted once.
 """
 
 import math
@@ -102,7 +103,9 @@ water_pen = (nf.join(water.select("NPDES_ID", "site"), on="NPDES_ID").join(nf_n,
                      kind="ENF_TYPE_DESC", n_sites="n_sites", program=pl.lit("water")))
 
 pen = (pl.concat([air_pen, waste_pen, water_pen]).filter(pl.col("date") >= START)
-       .unique(["site", "program", "action"]).join(sites, on="site", how="inner")
+       .unique(["site", "program", "action"])
+       # The air file often holds two records for one settlement (same site, date and amount, two action numbers)
+       .unique(["site", "program", "date", "penalty"]).join(sites, on="site", how="inner")
        .with_columns(multi=pl.col("n_sites") > 1))
 paid = pen.filter(pl.col("penalty") > 0)
 multi = paid.filter(pl.col("multi")).unique(["program", "action"])  # one total, however many Chicago sites it names
