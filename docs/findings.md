@@ -187,6 +187,33 @@ Seven of the eight EJ permits never acted on are industrial sites on the Southea
 
 Downtown towers mostly ran cooling water a little too warm, and most got a response. Industrial sites in EJ neighborhoods went over limits for solids, chlorine and metals by larger margins, and most got none on record.
 
+## 6. Per resident
+
+Population from the 2020 Census, summed from blocks to tracts. The 792 tracts hold 2,760,807 people, slightly more than the city's official 2,746,388, because tracts on the city line are counted whole. Inspections here are all three programs (air, hazardous waste, water) since 2010. Rates are group totals over group residents, not averages of tract rates.
+
+| Per 1,000 residents | EJ (755,158 people, 27%) | Rest of city (2,005,649) |
+|---|---|---|
+| Regulated facilities | 1.79 | 1.33 |
+| Inspections since 2010 | 1.85 | 0.45 |
+| Violation cases since 2010 (air, waste, water) | 0.31 | 0.12 |
+| Residents in a tract with no inspection since 2010 | 60% | 72% |
+
+Per resident, EJ neighborhoods get about four times the inspections, more than their extra facilities explain (about a third more facilities per resident). That fits sections 2 and 3: inspections go where the larger, regulated sites are.
+
+**Same burden, per resident.**
+
+| Burden fifth | EJ inspections per 1,000 | Other | EJ residents with none in their tract | Other |
+|---|---|---|---|---|
+| 1 (lowest) | – | 0.08 | – | 87% |
+| 2 | 0.13 | 0.11 | 59% | 84% |
+| 3 | 0.50 | 0.31 | 79% | 68% |
+| 4 | 0.67 | 0.45 | 70% | 66% |
+| 5 (highest) | 3.82 | 1.97 | 41% | 32% |
+
+In the top three fifths, EJ tracts get more inspections per resident, yet a larger share of their residents live in a tract that had none. The inspections pile up in a few EJ tracts with heavy industry, and many EJ tracts around them see none.
+
+**Exposures.** Inspections per resident rise with the exposures score (air, diesel, cancer risk, traffic, lead), from 0.40 in the lowest fifth to 1.65 in the highest. Still, 298,282 of the 542,773 people in the highest-exposure fifth (55%) live in a tract with no inspection since 2010. The largest groups are in Near North Side, South Lawndale, Garfield Ridge, West Lawn, Irving Park, North Lawndale, Clearing and Austin. The exposures score is built from air quality, diesel, traffic and lead, much of which comes from roads, rail and old housing that these permit programs do not cover.
+
 ## Definitions
 
 - **Case (air):** one record in the ICIS-Air violation history, a federally reportable or high priority violation. Date: the earliest determination date, or the high priority "day zero".
@@ -204,6 +231,6 @@ Downtown towers mostly ran cooling water a little too warm, and most got a respo
 - "Contiguous" is read as sharing a border, not only a corner.
 - The EJ Index data file is marked preliminary by the city.
 - "No recorded action" means none in public U.S. EPA and Illinois EPA data. Informal contacts kept only in Illinois EPA's paper files would not show; Illinois EPA does enter its formal and written water actions in EPA's system.
-- In sections 2 to 4, "inspection" means air or hazardous waste. Section 5 adds water.
+- In sections 2 to 4, "inspection" means air or hazardous waste. Sections 5 and 6 add water.
 - Some facility locations are mailing addresses, and the active flag lags closures.
-- Tracts are compared by counts and rank correlations, without population: inspections per resident would need Census population counts.
+- Sections 3 and 4 compare tracts by counts and rank correlations. Section 6 adds population, but residents of a tract are not always the people most exposed to a site in it: a facility on a tract line affects both sides.
