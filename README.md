@@ -4,7 +4,7 @@
 
 Vigilancia ("oversight" in Spanish) follows U.S. EPA and Illinois EPA enforcement records for Chicago's air, water and hazardous waste facilities. It compares the city's environmental justice (EJ) neighborhoods with the rest of the city on who gets inspected, whether violations lead to formal action and penalties, and which sites keep violating.
 
-The analysis is done, and a map app lets you explore it: see [The app](#the-app).
+The analysis is done. **Explore it in the live map app: [vigilancia-chicago.streamlit.app](https://vigilancia-chicago.streamlit.app)**
 
 ## First results
 
@@ -31,7 +31,7 @@ Facilities in EJ neighborhoods are inspected about twice as often, also when lar
 
 ## The app
 
-A Streamlit app with a map of every tract and regulated facility, shaded by EJ status, pollution burden or inspections per resident. Hover a tract or a facility for its numbers. Other tabs compare EJ neighborhoods with the rest of the city (with 95% ranges), and list the repeat violators, water permits and penalties, searchable by site or community area.
+Live at [vigilancia-chicago.streamlit.app](https://vigilancia-chicago.streamlit.app). A Streamlit app with a map of every tract and regulated facility, shaded by EJ status, pollution burden or inspections per resident. Hover a tract or a facility for its numbers. Other tabs compare EJ neighborhoods with the rest of the city (with 95% ranges), and list the repeat violators, water permits and penalties, searchable by site or community area.
 
 ```bash
 uv sync
@@ -95,7 +95,6 @@ Outputs go to `data/out`.
 
 ## Next
 
-- Publish the app online (Streamlit Community Cloud)
 - Refresh with each quarterly ECHO release
 
 ## License
